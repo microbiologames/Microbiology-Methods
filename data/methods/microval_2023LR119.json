@@ -1,0 +1,52 @@
+{
+  "id": "microval--2023lr119",
+  "source": "MICROVAL",
+  "source_certificate_number": "2023LR119",
+  "commercial_name": "The confirmation of presumptive Legionella spp. colonies isolated from selective and non-selective agars and under specified conditions for a genus level claim",
+  "manufacturer": {
+    "name": "Autobio Diagnostics Co., ltd",
+    "address_raw": null,
+    "represented_in_europe": null,
+    "site_of_production": null
+  },
+  "method_type": {
+    "action": null,
+    "category": "culture_media"
+  },
+  "target_organism": {
+    "normalized": "Listeria spp.",
+    "raw": "Listeria spp."
+  },
+  "reference_method": {
+    "standard": "ISO 1173",
+    "raw": "ISO 1173"
+  },
+  "validation_scope": {
+    "raw": "(not published on MicroVal's public certificate listing)",
+    "matrices": [],
+    "excluded_matrices": [],
+    "max_test_portion_g": null
+  },
+  "study_design": {
+    "protocol_standard": "EN ISO 16140-2:2016",
+    "study_type": "unknown",
+    "number_of_labs": null,
+    "number_of_samples": null
+  },
+  "certification": {
+    "original_date": "2026-11-11",
+    "renewal_dates": [],
+    "extension_dates": [],
+    "current_expiry": "2026-11-10",
+    "status": "expired"
+  },
+  "performance": null,
+  "traceability": {
+    "source_document_type": "live_web_page",
+    "source_document_url": "https://nen.bettywebblocks.com/view-microval-confirmation",
+    "summary_report_pdf_url": "https://assets.eu.bettyblocks.com/eu-central-1-2e826c3765f4401c84671a06de961fc7/e1e4b8ec2b22479080d36038777c5403/52954/N_625__TC__2023LR119_-_Autof_ms1000_Legionella_spp._-_ILS_Report_V2.pdf",
+    "extraction_date": null,
+    "extraction_confidence": "high",
+    "notes": "MicroVal listing page label: 'view-microval-confirmation'. Raw status text: 'Valid', raw expiry text: '10-11-2026'. Study report available for further mining."
+  }
+}

@@ -18,8 +18,8 @@
     "raw": "Salmonella spp.; Typing of 106 serovars"
   },
   "reference_method": {
-    "standard": "ISO 6579-1:2017, ISO/TR 6579-3:2014, ISO 6579-4",
-    "raw": "ISO 6579-1:2017, ISO/TR 6579-3:2014, ISO 6579-4"
+    "standard": "ISO 6579-1:2017, ISO/TR 6579-3:2014, ISO 6579-4:2025",
+    "raw": "ISO 6579-1:2017, ISO/TR 6579-3:2014, ISO 6579-4:2025"
   },
   "validation_scope": {
     "raw": "(not published on MicroVal's public certificate listing)",
@@ -38,7 +38,7 @@
     "original_date": "2022-12-02",
     "renewal_dates": [],
     "extension_dates": [],
-    "current_expiry": "2026-12-01",
+    "current_expiry": "2026-12-31",
     "status": "active"
   },
   "performance": null,
@@ -48,6 +48,6 @@
     "summary_report_pdf_url": "https://assets.eu.bettyblocks.com/eu-central-1-2e826c3765f4401c84671a06de961fc7/e1e4b8ec2b22479080d36038777c5403/39157/2021LR107_-__Check___Trace_Salmonella_2.0_-_Report_MCS_ILS_V8.pdf",
     "extraction_date": null,
     "extraction_confidence": "high",
-    "notes": "MicroVal listing page label: 'view-microval-confirmation'. Raw status text: 'Valid', raw expiry text: '01-12-2026'. Study report available for further mining."
+    "notes": "MicroVal listing page label: 'view-microval-confirmation'. Raw status text: 'Valid', raw expiry text: '31-12-2026'. Study report available for further mining."
   }
 }
