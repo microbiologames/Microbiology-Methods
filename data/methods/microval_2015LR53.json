@@ -44,7 +44,7 @@
     "renewal_dates": [],
     "extension_dates": [],
     "current_expiry": "2026-11-21",
-    "status": "active"
+    "status": "expired"
   },
   "performance": null,
   "traceability": {
@@ -53,6 +53,6 @@
     "summary_report_pdf_url": "https://assets.eu.bettyblocks.com/eu-central-1-2e826c3765f4401c84671a06de961fc7/e1e4b8ec2b22479080d36038777c5403/22038/2015LR53_-_RiboFlow_Listeria_Twin_-Summary_Report.pdf",
     "extraction_date": null,
     "extraction_confidence": "high",
-    "notes": "MicroVal listing page label: 'view-microval'. Raw status text: 'Valid', raw expiry text: '21-11-2026'. Study report available for further mining."
+    "notes": "MicroVal listing page label: 'view-microval'. Raw status text: 'Not renewed', raw expiry text: '21-11-2026'. Study report available for further mining."
   }
 }

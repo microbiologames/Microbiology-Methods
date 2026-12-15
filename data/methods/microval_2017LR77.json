@@ -42,16 +42,16 @@
     "original_date": "2018-12-13",
     "renewal_dates": [],
     "extension_dates": [],
-    "current_expiry": "2026-12-12",
+    "current_expiry": "2030-12-12",
     "status": "active"
   },
   "performance": null,
   "traceability": {
     "source_document_type": "live_web_page",
     "source_document_url": "https://nen.bettywebblocks.com/view-microval",
-    "summary_report_pdf_url": "https://assets.eu.bettyblocks.com/eu-central-1-2e826c3765f4401c84671a06de961fc7/e1e4b8ec2b22479080d36038777c5403/22434/2017LR77_MCS_extension_summary_report_v1.pdf",
+    "summary_report_pdf_url": "https://assets.eu.bettyblocks.com/eu-central-1-2e826c3765f4401c84671a06de961fc7/e1e4b8ec2b22479080d36038777c5403/22434/N_633__TC__2017LR77_-_Assurance_GDS_for_Cronobactoer_Tq_-_MCS_Extension_summary_report.pdf",
     "extraction_date": null,
     "extraction_confidence": "high",
-    "notes": "MicroVal listing page label: 'view-microval'. Raw status text: 'Valid', raw expiry text: '12-12-2026'. Study report available for further mining."
+    "notes": "MicroVal listing page label: 'view-microval'. Raw status text: 'Valid', raw expiry text: '12-12-2030'. Study report available for further mining."
   }
 }
