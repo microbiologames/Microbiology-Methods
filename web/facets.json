@@ -1,6 +1,6 @@
 {
   "generated_from": "data/methods",
-  "count": 234,
+  "count": 235,
   "facets": {
     "organisms": [
       "Antibiotic residues",
@@ -16,6 +16,7 @@
       "Escherichia coli",
       "Escherichia coli O157",
       "Escherichia coli and coliforms",
+      "Legionella spp",
       "Listeria monocytogenes",
       "Listeria spp.",
       "Listeria spp. and L. monocytogenes",
@@ -66,7 +67,7 @@
       "Campden BRI",
       "Eurofins",
       "Inovalys",
-      "Institut Pasteur de Lille",
+      "ISHA",
       "Microsept",
       "Q-lip"
     ],

@@ -40,7 +40,7 @@
     "original_date": "2015-02-26",
     "renewal_dates": [],
     "extension_dates": [],
-    "current_expiry": "2027-02-25",
+    "current_expiry": "2031-02-25",
     "status": "active"
   },
   "performance": null,
@@ -50,6 +50,6 @@
     "summary_report_pdf_url": "https://assets.eu.bettyblocks.com/eu-central-1-2e826c3765f4401c84671a06de961fc7/e1e4b8ec2b22479080d36038777c5403/17063/2013LR45_-_FOSS_BactoScan_FC_FC__-_Summary_report.pdf",
     "extraction_date": null,
     "extraction_confidence": "high",
-    "notes": "MicroVal listing page label: 'view-microval'. Raw status text: 'Valid', raw expiry text: '25-02-2027'. Study report available for further mining."
+    "notes": "MicroVal listing page label: 'view-microval'. Raw status text: 'Valid', raw expiry text: '25-02-2031'. Study report available for further mining."
   }
 }
